@@ -1,0 +1,61 @@
+*{box-sizing:border-box}
+:root{--ink:#0d3050;--gold:#ffda50;--cream:#fffdf3;--sky:#1578bc}
+body{margin:0;min-height:100vh;color:var(--ink);font:16px/1.4 "Trebuchet MS",Arial,sans-serif;background:linear-gradient(#8ad8ff,#e5f8ff) fixed}
+body:before,body:after{content:"";position:fixed;z-index:-1;width:260px;height:55px;background:#ffffffad;border-radius:90px;box-shadow:42px -30px 0 0 white,112px -61px 0 8px white,170px -18px white;left:-250px;top:31%}
+body:after{left:auto;right:-65px;top:53%;transform:scale(.8)}
+header,main{width:min(1050px,92%);margin:auto}
+header,.row,.brand,h2{display:flex;align-items:center;gap:10px}
+header,.row{justify-content:space-between}
+header{padding:19px 0 10px}
+h1,h2,.brand,button,output{font-family:"Arial Rounded MT Bold","Arial Black",system-ui,sans-serif;font-weight:900;letter-spacing:-.04em}
+.brand{font-size:25px;gap:5px}
+.brand b,h2 b{font-size:15px;padding:2px 8px;background:var(--gold);border:2px solid;border-radius:10px;letter-spacing:0}
+.brand i{width:33px;height:33px;background:white;border:3px solid;border-radius:50%;box-shadow:0 3px #0d3050;position:relative;margin-right:6px}
+.brand i:before{content:"";position:absolute;left:12px;top:4px;width:7px;height:9px;border:solid var(--ink);border-width:0 0 3px 3px;transform:rotate(15deg)}
+.hero{display:grid;grid-template-columns:1.12fr 1fr;align-items:center;padding:14px 0 26px}
+.hero img{width:100%;height:245px;object-fit:contain}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-weight:900;font-size:12px}
+h1{font-size:clamp(38px,5vw,67px);line-height:1.02;margin:13px 0;text-shadow:0 3px white;letter-spacing:-.055em}
+p{margin:0;overflow-wrap:anywhere}
+.hero p{max-width:410px;font-size:18px}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.ticket{background:var(--cream);border:3px solid;border-radius:24px;box-shadow:0 5px var(--ink);padding:22px 26px;min-width:0}
+h2{font-size:24px;line-height:1.2;margin:0}
+.columns h2{padding-bottom:16px;border-bottom:2px dashed #abc5ce;margin-bottom:20px}
+h2 b{background:#bcf0ff}
+label,strong{font-weight:bold}
+input,button{font:inherit;color:inherit}
+input{width:100%;accent-color:var(--sky)}
+#goal{padding:12px;border:2px solid;border-radius:12px;margin:8px 0 16px;background:white}
+output{font-size:24px;color:#0966a4}
+#amount{cursor:pointer;margin:4px 0 0;min-height:24px}
+.ticks{font-size:13px;color:#40576c}
+button{cursor:pointer;border:2px solid var(--ink);border-radius:30px;background:white;box-shadow:0 3px var(--ink);font-weight:900;padding:8px 18px;min-height:42px}
+button:hover:not(:disabled){transform:translateY(-2px)}
+button:active:not(:disabled){transform:translateY(2px);box-shadow:none}
+button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid #914dd7;outline-offset:3px}
+#borrow{background:var(--gold);display:block;width:100%;margin-top:19px;padding:12px;font-size:19px}
+#borrow span{margin-left:10px}
+#status:not(:empty){margin-top:15px;font-weight:bold;overflow-wrap:anywhere}
+.slot{display:grid;grid-template-columns:1fr auto;gap:5px;margin-bottom:12px;align-items:center}
+.slot span{font-size:14px}
+progress{grid-column:1/-1;width:100%;height:13px;border:0;border-radius:12px;overflow:hidden;background:#d8ebf4;accent-color:var(--sky)}
+progress::-webkit-progress-bar{background:#d8ebf4}
+progress::-webkit-progress-value{background:var(--sky);border-radius:12px}
+.slot:nth-child(even) progress::-webkit-progress-value{background:#26b59c}
+#advice{border-radius:14px;background:#d8f2ff;padding:14px;font-size:15px;overflow-wrap:anywhere}
+#advice:empty{display:none}
+.ledger{margin:25px 0 48px}
+#history p{padding-top:12px;margin-top:12px;border-top:2px dashed #abc5ce}
+@media(max-width:750px){
+  .columns{grid-template-columns:1fr}
+  .hero{grid-template-columns:1fr;text-align:center;padding:18px 0}
+  .hero img{height:155px;margin-top:10px}
+  .hero p{margin:auto;font-size:16px}
+  .ticket{padding:20px 16px}
+  .brand{font-size:20px}
+  h2{font-size:20px}
+  button{padding:7px 12px;font-size:14px}
+  header,.row{flex-wrap:wrap}
+}

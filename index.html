@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#96dcff">
+  <title>TimeBank 22 · Borrow time from tomorrow</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="engine.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><i aria-hidden="true"></i>TimeBank <b>22</b></div>
+    <button id="reset" type="button">↻ Reset</button>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <div class="eyebrow">✦ &nbsp; 22nd century gadget lab</div>
+        <h1>Borrow time<br>from tomorrow.</h1>
+        <p>Give today a few extra minutes and see how tomorrow changes.</p>
+      </div>
+      <img src="crew.svg" alt="">
+    </section>
+    <div class="columns">
+      <section class="ticket">
+        <h2><b>01</b> Your time request</h2>
+        <label for="goal">What are you working on?</label>
+        <input id="goal" type="text" value="Finish my prototype" autocomplete="off">
+        <div class="row">
+          <label for="amount">Minutes to borrow</label>
+          <output for="amount" id="minutes">30</output>
+        </div>
+        <input id="amount" type="range" min="5" max="90" step="5" value="30">
+        <div class="row ticks" aria-hidden="true"><span>5 min</span><span>90 min</span></div>
+        <button id="borrow" type="button">Borrow time <span aria-hidden="true">→</span></button>
+        <div id="status" role="status" aria-live="polite"></div>
+      </section>
+      <section class="ticket">
+        <h2><b>02</b> Live timeline</h2>
+        <div id="timeline"></div>
+        <div id="advice"></div>
+      </section>
+    </div>
+    <section class="ticket ledger">
+      <div class="row">
+        <h2>Time history</h2>
+        <button id="undo" type="button">↶ Undo last</button>
+      </div>
+      <div id="history"></div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 260" fill="#fff" stroke="#0d3050" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<g id="bot"><path d="M0-32v-16"/><circle cy="-52" r="7" fill="#ffda50"/>
+<rect x="-45" y="-34" width="90" height="72" rx="28" fill="currentColor"/>
+<rect x="-36" y="-22" width="72" height="42" rx="20"/>
+<path d="M-13-7v9M13-7v9" stroke-width="7"/><path d="M-5 7q5 5 10 0" fill="none" stroke-width="3"/>
+<circle cy="31" r="7" fill="#ffda50"/><circle cx="-38" cy="31" r="11"/><circle cx="38" cy="31" r="11"/></g>
+<path id="spark" d="M0-16 4-4 15 0 4 4 0 16-4 4-15 0-4-4Z" fill="#ffda50" stroke-width="2"/>
+</defs>
+<ellipse cx="250" cy="143" rx="233" ry="63" transform="rotate(-13 250 143)" fill="none" stroke="#fff" stroke-dasharray="8 10"/>
+<g transform="translate(250 147) rotate(9)">
+<rect x="-21" y="-122" width="42" height="31" rx="7" fill="#ffda50"/>
+<circle cy="5" r="102" fill="#153855"/><circle r="102" fill="#ffda50"/><circle r="86" fill="#fffdf3"/>
+<path d="M0 0V-84A84 84 0 0 1 73 42Z" fill="#75ddf8" stroke="none"/>
+<path d="M0-75v9M75 0h-9M0 75v-9M-75 0h9M-38-65l4 7M65-38l-7 4M38 65l-4-7M-65 38l7-4M-65-38l7 4M65 38l-7-4M-38 65l4-7M38-65l-4 7"/>
+<path d="M-41-25 0 0 50-35" fill="none" stroke-width="10"/><circle r="10" fill="#ff616c"/></g>
+<use href="#bot" transform="translate(117 164) rotate(-13)" color="#ff6c77"/>
+<use href="#bot" transform="translate(372 87) rotate(14)" color="#368efa"/>
+<use href="#bot" transform="translate(350 209) rotate(-6) scale(.9)" color="#32c6a7"/>
+<use href="#spark" x="103" y="52"/><use href="#spark" x="453" y="167"/><use href="#spark" x="57" y="215"/>
+</svg>
